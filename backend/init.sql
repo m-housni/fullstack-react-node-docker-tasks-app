@@ -1,0 +1,12 @@
+CREATE TABLE IF NOT EXISTS tasks (
+  id SERIAL PRIMARY KEY,
+  title TEXT NOT NULL,
+  is_complete INT DEFAULT 0
+);
+
+CREATE TABLE IF NOT EXISTS users (
+  id SERIAL PRIMARY KEY,
+  name TEXT NOT NULL,
+  password TEXT NOT NULL,
+  token TEXT DEFAULT NULL
+);
